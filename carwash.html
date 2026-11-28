@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لمعة | مغسلة سيارات في الرياض</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f9; --surface:#fff; --ink:#101828; --muted:#5a6473;
+  --line:#e5e8ee; --accent:#0f766e; --accent-ink:#fff; --accent-soft:#e6f4f1;
+  --radius:20px; --shadow:0 12px 34px rgba(16,24,40,.08); --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);direction:rtl;
+  font-family:"Tajawal","Cairo","Noto Kufi Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  line-height:1.75;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;letter-spacing:-.2px}
+.container{max-width:var(--max);margin:0 auto;padding:0 22px}
+.demo-bar{background:#101828;color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+.demo-bar b{color:#ffd479;font-weight:800}
+.site-header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.9);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:18px;height:74px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:20px}
+.brand .mark{width:40px;height:40px;border-radius:13px;background:var(--accent);color:#fff;
+  display:grid;place-items:center;font-size:19px;font-weight:800}
+.nav{display:flex;gap:24px;margin-inline-start:auto;font-size:15px;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;
+  padding:13px 22px;font-weight:700;font-size:16px;border:1px solid transparent;cursor:pointer;
+  transition:transform .16s,box-shadow .16s;font-family:inherit}
+.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 10px 22px rgba(16,24,40,.14)}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-wa{background:#25d366;color:#06301a}
+.btn-sm{padding:10px 16px;font-size:15px;border-radius:12px}
+.hero{padding:60px 0 26px}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:46px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--accent-soft);color:var(--accent);
+  font-weight:700;font-size:14px;padding:7px 15px;border-radius:999px;margin-bottom:18px}
+h1{font-size:clamp(30px,4.1vw,45px);margin:0 0 16px}
+.lead{font-size:19px;color:var(--muted);margin:0 0 26px;max-width:52ch}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--muted)}
+.trust b{color:var(--ink);font-size:16px;display:block}
+.hero-card{background:var(--surface);border:1px solid var(--line);border-radius:26px;
+  padding:26px;box-shadow:var(--shadow)}
+.hero-visual{border-radius:20px;min-height:230px;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2,var(--accent)) 100%)}
+.hero-visual .glow{position:absolute;width:260px;height:260px;border-radius:50%;
+  background:rgba(255,255,255,.16);top:-90px;inset-inline-start:-60px}
+.hero-visual .glow.two{width:180px;height:180px;bottom:-70px;inset-inline-start:auto;inset-inline-end:-40px;opacity:.5}
+.hero-visual .stat{position:absolute;inset-inline-start:20px;bottom:18px;color:#fff}
+.hero-visual .stat b{display:block;font-size:30px;line-height:1.2}
+.hero-visual .stat span{font-size:13px;opacity:.9}
+.hero-visual .tag{position:absolute;top:18px;inset-inline-end:18px;background:rgba(255,255,255,.92);
+  color:var(--ink);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+.hero-card .quick{margin-top:18px;display:grid;gap:10px;font-size:15px}
+.hero-card .quick div{display:flex;justify-content:space-between;gap:12px;
+  border-bottom:1px dashed var(--line);padding-bottom:9px}
+.hero-card .quick div:last-child{border-bottom:0}
+.hero-card .quick span{color:var(--muted)}
+.section{padding:54px 0}
+.section-head{max-width:60ch;margin-bottom:30px}
+.section-head h2{font-size:clamp(24px,3vw,32px);margin:0 0 10px}
+.section-head p{margin:0;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+  display:flex;flex-direction:column}
+.card .ico{width:46px;height:46px;border-radius:14px;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:20px}
+.card p{margin:0 0 16px;color:var(--muted);font-size:15.5px}
+.card ul{margin:0 0 18px;padding:0;list-style:none;font-size:15px;color:var(--ink)}
+.card ul li{padding-inline-start:24px;position:relative;margin-bottom:7px}
+.card ul li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--accent);font-weight:800}
+.price{margin-top:auto;font-size:24px;font-weight:800}
+.price small{font-size:14px;font-weight:600;color:var(--muted)}
+.badge{display:inline-block;align-self:flex-start;background:var(--accent-soft);color:var(--accent);font-size:12.5px;
+  font-weight:800;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{aspect-ratio:4/3;border-radius:18px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.tile .label{position:absolute;inset-inline-start:12px;bottom:12px;background:rgba(16,24,40,.72);
+  color:#fff;font-size:12.5px;padding:4px 11px;border-radius:999px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.step .num{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;
+  display:grid;place-items:center;font-weight:800;margin-bottom:12px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.quote .stars{color:#f5a524;font-size:15px;letter-spacing:2px;margin-bottom:10px}
+.quote p{margin:0 0 14px;font-size:15.5px}
+.quote .who{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-weight:800;font-size:14px}
+.booking{display:grid;grid-template-columns:.95fr 1.05fr;gap:36px;align-items:start;
+  background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:34px;box-shadow:var(--shadow)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .full{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+input,select,textarea{width:100%;font-family:inherit;font-size:16px;padding:12px 14px;border-radius:12px;
+  border:1px solid var(--line);background:#fbfcfe;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.info-list{display:grid;gap:14px;font-size:15.5px}
+.info-list .row{display:flex;gap:12px;align-items:flex-start}
+.info-list .ico{width:38px;height:38px;border-radius:12px;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;flex:0 0 auto}
+.info-list b{display:block;font-size:15px}
+.info-list span{color:var(--muted);font-size:14.5px}
+.site-footer{background:#0f172a;color:#c3ccdb;padding:46px 0 28px;margin-top:24px;font-size:14.5px}
+.site-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.site-footer h4{color:#fff;margin:0 0 10px;font-size:16px}
+.site-footer a{color:#c3ccdb}
+.site-footer a:hover{color:#fff}
+.site-footer .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:18px;
+  font-size:13px;color:#8e9ab0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fab{position:fixed;inset-inline-start:20px;bottom:20px;z-index:50;background:#25d366;color:#06301a;
+  border-radius:999px;padding:13px 20px;font-weight:800;box-shadow:0 12px 26px rgba(0,0,0,.22);
+  display:inline-flex;gap:9px;align-items:center;font-size:15px}
+.map{border-radius:var(--radius);border:1px solid var(--line);background:
+  repeating-linear-gradient(45deg,#eef2f7 0 12px,#e8eef6 12px 24px);min-height:240px;
+  display:grid;place-items:center;color:var(--muted);font-size:14px;text-align:center;padding:20px}
+@media(max-width:900px){
+  .hero-grid,.booking{grid-template-columns:1fr;gap:28px}
+  .cards,.quotes,.steps{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .nav{display:none}
+  .header-inner{height:66px}
+  .site-footer .cols{grid-template-columns:1fr}
+  .hero{padding:36px 0 10px}
+  .section{padding:38px 0}
+  body{font-size:16px}
+  .booking{padding:22px}
+  .form{grid-template-columns:1fr}
+}
+
+/* ---- inline icon system (masked, inherits accent color) ---- */
+.ico{color:var(--accent)}
+.ic{display:block;width:23px;height:23px;background:currentColor;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-position:center;mask-position:center;
+  -webkit-mask-size:contain;mask-size:contain}
+.ic-bolt{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M13 2.5 4.5 14H11l-1 7.5L19.5 10H13z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M13 2.5 4.5 14H11l-1 7.5L19.5 10H13z'/%3E%3C/svg%3E")}
+.ic-car{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.2 13.8l1.6-4.3A2 2 0 0 1 7.7 8.2h8.6a2 2 0 0 1 1.9 1.3l1.6 4.3'/%3E%3Cpath d='M3.2 13.8h17.6v4h-2.6M3.2 13.8v4h2.6'/%3E%3Ccircle cx='7.4' cy='17.8' r='1.6'/%3E%3Ccircle cx='16.6' cy='17.8' r='1.6'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.2 13.8l1.6-4.3A2 2 0 0 1 7.7 8.2h8.6a2 2 0 0 1 1.9 1.3l1.6 4.3'/%3E%3Cpath d='M3.2 13.8h17.6v4h-2.6M3.2 13.8v4h2.6'/%3E%3Ccircle cx='7.4' cy='17.8' r='1.6'/%3E%3Ccircle cx='16.6' cy='17.8' r='1.6'/%3E%3C/svg%3E")}
+.ic-sparkle{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='M11 3.2l1.7 4.4 4.4 1.7-4.4 1.7L11 15.4 9.3 11 4.9 9.3l4.4-1.7z'/%3E%3Cpath d='M18.2 15.2l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='M11 3.2l1.7 4.4 4.4 1.7-4.4 1.7L11 15.4 9.3 11 4.9 9.3l4.4-1.7z'/%3E%3Cpath d='M18.2 15.2l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z'/%3E%3C/svg%3E")}
+.ic-clock{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='8.4'/%3E%3Cpath d='M12 7.6V12l3 1.9'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='8.4'/%3E%3Cpath d='M12 7.6V12l3 1.9'/%3E%3C/svg%3E")}
+.ic-shield{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.2l7 2.7v5.4c0 4-2.9 7.3-7 9.5-4.1-2.2-7-5.5-7-9.5V5.9z'/%3E%3Cpath d='M9 12l2.2 2.2 4.3-4.6'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.2l7 2.7v5.4c0 4-2.9 7.3-7 9.5-4.1-2.2-7-5.5-7-9.5V5.9z'/%3E%3Cpath d='M9 12l2.2 2.2 4.3-4.6'/%3E%3C/svg%3E")}
+.ic-check{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='8.4'/%3E%3Cpath d='M8.4 12.2l2.5 2.5 4.7-5'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='8.4'/%3E%3Cpath d='M8.4 12.2l2.5 2.5 4.7-5'/%3E%3C/svg%3E")}
+.ic-pin{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21c4.2-4.6 6.5-7.7 6.5-10.6A6.5 6.5 0 0 0 5.5 10.4C5.5 13.3 7.8 16.4 12 21z'/%3E%3Ccircle cx='12' cy='10.3' r='2.4'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21c4.2-4.6 6.5-7.7 6.5-10.6A6.5 6.5 0 0 0 5.5 10.4C5.5 13.3 7.8 16.4 12 21z'/%3E%3Ccircle cx='12' cy='10.3' r='2.4'/%3E%3C/svg%3E")}
+.ic-phone{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.3 3.6h2.9l1.6 4-2 1.4a11.6 11.6 0 0 0 5.8 5.8l1.4-2 4 1.6v2.9a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.3 5.8a2 2 0 0 1 2-2.2z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.3 3.6h2.9l1.6 4-2 1.4a11.6 11.6 0 0 0 5.8 5.8l1.4-2 4 1.6v2.9a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.3 5.8a2 2 0 0 1 2-2.2z'/%3E%3C/svg%3E")}
+.ic-pencil{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l4.2-.9L20 7.3a2 2 0 0 0-2.8-2.8L5.4 16.3z'/%3E%3Cpath d='M15.6 6.2l2.8 2.8'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l4.2-.9L20 7.3a2 2 0 0 0-2.8-2.8L5.4 16.3z'/%3E%3Cpath d='M15.6 6.2l2.8 2.8'/%3E%3C/svg%3E")}
+.ic-mobile{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='7' y='2.6' width='10' height='18.8' rx='2.4'/%3E%3Cpath d='M10.9 18.4h2.2'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='7' y='2.6' width='10' height='18.8' rx='2.4'/%3E%3Cpath d='M10.9 18.4h2.2'/%3E%3C/svg%3E")}
+.ic-target{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7'%3E%3Ccircle cx='12' cy='12' r='8.4'/%3E%3Ccircle cx='12' cy='12' r='4.5'/%3E%3Ccircle cx='12' cy='12' r='1.1'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7'%3E%3Ccircle cx='12' cy='12' r='8.4'/%3E%3Ccircle cx='12' cy='12' r='4.5'/%3E%3Ccircle cx='12' cy='12' r='1.1'/%3E%3C/svg%3E")}
+.ic-tooth{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.4 3.6c-2.1 0-3.4 1.9-3.4 4.1 0 3.6 1.2 4.8 1.7 7.5.3 1.8 1.6 2.1 2.1.6.4-1.3.7-2.7 1.4-2.7s1 1.4 1.4 2.7c.5 1.5 1.8 1.2 2.1-.6.5-2.7 1.7-3.9 1.7-7.5 0-2.2-1.3-4.1-3.4-4.1-1.2 0-1.6.7-2.1.7s-.9-.7-2.1-.7z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.4 3.6c-2.1 0-3.4 1.9-3.4 4.1 0 3.6 1.2 4.8 1.7 7.5.3 1.8 1.6 2.1 2.1.6.4-1.3.7-2.7 1.4-2.7s1 1.4 1.4 2.7c.5 1.5 1.8 1.2 2.1-.6.5-2.7 1.7-3.9 1.7-7.5 0-2.2-1.3-4.1-3.4-4.1-1.2 0-1.6.7-2.1.7s-.9-.7-2.1-.7z'/%3E%3C/svg%3E")}
+.ic-smile{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='8.4'/%3E%3Cpath d='M8.4 13.9a4.4 4.4 0 0 0 7.2 0'/%3E%3Cpath d='M9.2 9.4v1M14.8 9.4v1'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='8.4'/%3E%3Cpath d='M8.4 13.9a4.4 4.4 0 0 0 7.2 0'/%3E%3Cpath d='M9.2 9.4v1M14.8 9.4v1'/%3E%3C/svg%3E")}
+.ic-wrench{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.2 3.6a4.6 4.6 0 0 1 5.2 6l-2.4-1.3-1.5-1.6z'/%3E%3Cpath d='M16.2 7.2 6.6 16.8a2.2 2.2 0 1 0 3.1 3.1l9.6-9.6'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.2 3.6a4.6 4.6 0 0 1 5.2 6l-2.4-1.3-1.5-1.6z'/%3E%3Cpath d='M16.2 7.2 6.6 16.8a2.2 2.2 0 1 0 3.1 3.1l9.6-9.6'/%3E%3C/svg%3E")}
+.ic-alert{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.9 21 20H3z'/%3E%3Cpath d='M12 9.6v4.3M12 16.9v.2'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.9 21 20H3z'/%3E%3Cpath d='M12 9.6v4.3M12 16.9v.2'/%3E%3C/svg%3E")}
+.ic-user{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8.4' r='3.6'/%3E%3Cpath d='M4.9 20c0-3.6 3.2-5.7 7.1-5.7s7.1 2.1 7.1 5.7'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8.4' r='3.6'/%3E%3Cpath d='M4.9 20c0-3.6 3.2-5.7 7.1-5.7s7.1 2.1 7.1 5.7'/%3E%3C/svg%3E")}
+.ic-card{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round'%3E%3Crect x='3' y='6' width='18' height='12.6' rx='2.4'/%3E%3Cpath d='M3 10.5h18'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round'%3E%3Crect x='3' y='6' width='18' height='12.6' rx='2.4'/%3E%3Cpath d='M3 10.5h18'/%3E%3C/svg%3E")}
+.ic-lock{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4.6' y='10' width='14.8' height='10.4' rx='2.4'/%3E%3Cpath d='M8.2 10V7.4a3.8 3.8 0 0 1 7.6 0V10'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4.6' y='10' width='14.8' height='10.4' rx='2.4'/%3E%3Cpath d='M8.2 10V7.4a3.8 3.8 0 0 1 7.6 0V10'/%3E%3C/svg%3E")}
+.ic-droplet{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='M12 3.3c3.1 3.4 5.8 6.3 5.8 9.2a5.8 5.8 0 0 1-11.6 0c0-2.9 2.7-5.8 5.8-9.2z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='M12 3.3c3.1 3.4 5.8 6.3 5.8 9.2a5.8 5.8 0 0 1-11.6 0c0-2.9 2.7-5.8 5.8-9.2z'/%3E%3C/svg%3E")}
+.ic-leaf{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 4c-9 0-15 3.7-15 10a5 5 0 0 0 5 5c6.4 0 10-6 10-15z'/%3E%3Cpath d='M5 20c1.8-5 5.3-8.2 9.6-10.2'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 4c-9 0-15 3.7-15 10a5 5 0 0 0 5 5c6.4 0 10-6 10-15z'/%3E%3Cpath d='M5 20c1.8-5 5.3-8.2 9.6-10.2'/%3E%3C/svg%3E")}
+
+</style>
+<style>
+  :root{--accent:#0e7490;--accent-2:#155e75;--accent-soft:#e0f2fe;--ink:#0b1a2b}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">نموذج تجريبي للعرض فقط <b>·</b> الأسماء والأرقام والأسعار وهمية</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand"><span class="mark">ل</span> لمعة</div>
+    <nav class="nav">
+      <a href="#services">الخدمات</a>
+      <a href="#why">ليش لمعة</a>
+      <a href="#reviews">آراء العملاء</a>
+      <a href="#booking">الحجز</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#booking">احجز موعدك</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">مغسلة سيارات · حي الياسمين، الرياض</span>
+      <h1>سيارتك نظيفة ولامعة قبل ما تخلص قهوتك</h1>
+      <p class="lead">غسيل داخلي وخارجي وتلميع، بأسعار واضحة ووقت محدد. احجز من جوالك، تعال في موعدك، ولا تنتظر في الطابور.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#booking">احجز موعدك الآن</a>
+        <a class="btn btn-ghost" href="#services">شوف الباقات</a>
+      </div>
+      <div class="trust">
+        <div><b>4.8 من 5</b> من 312 تقييم</div>
+        <div><b>20 دقيقة</b> متوسط الغسلة السريعة</div>
+        <div><b>7 أيام</b> من 9 صباحًا إلى 11 مساءً</div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-visual">
+        <div class="glow"></div><div class="glow two"></div>
+        <div class="tag">العرض هذا الأسبوع</div>
+        <div class="stat"><b>45 ر.س</b><span>الغسلة الكاملة بدل 60</span></div>
+      </div>
+      <div class="quick">
+        <div><span>الموقع</span><b>طريق الأمير محمد بن سلمان</b></div>
+        <div><span>المواعيد</span><b>9 ص - 11 م</b></div>
+        <div><span>الحجز</span><b>بدون انتظار</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <h2>باقات واضحة، بدون مفاجآت</h2>
+      <p>كل باقة تشمل التجفيف والتلميع النهائي. الأسعار للسيارات الصغيرة والمتوسطة، والدفع عند الاستلام.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ico"><i class="ic ic-bolt"></i></div>
+        <span class="badge">الأكثر طلبًا</span>
+        <h3>الغسلة السريعة</h3>
+        <p>للي وقته ضيق ويبغى سيارته ترجع تلمع.</p>
+        <ul><li>غسيل خارجي كامل</li><li>تنظيف الجنوط</li><li>تجفيف يدوي</li></ul>
+        <div class="price">25 <small>ر.س</small></div>
+      </div>
+      <div class="card">
+        <div class="ico"><i class="ic ic-car"></i></div>
+        <h3>الغسلة الكاملة</h3>
+        <p>داخلي وخارجي، تطلع كأنها جديدة.</p>
+        <ul><li>غسيل خارجي وداخلي</li><li>تلميع الجنوط والإطارات</li><li>تنظيف الزجاج من الداخل</li><li>معطر جو</li></ul>
+        <div class="price">45 <small>ر.س</small></div>
+      </div>
+      <div class="card">
+        <div class="ico"><i class="ic ic-sparkle"></i></div>
+        <h3>تلميع وحماية</h3>
+        <p>لمعة أعمق وحماية للطلاء تدوم أسبوعين.</p>
+        <ul><li>تلميع يدوي كامل</li><li>طبقة شمع حماية</li><li>معالجة البقع الداخلية</li></ul>
+        <div class="price">120 <small>ر.س</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <div class="container">
+    <div class="section-head"><h2>ليش الناس ترجع لنا</h2><p>ثلاثة أشياء بس، وملتزمين فيها كل يوم.</p></div>
+    <div class="cards">
+      <div class="card"><div class="ico"><i class="ic ic-clock"></i></div><h3>وقت محدد</h3><p>الغسلة السريعة 20 دقيقة والكاملة 40، وإذا تأخرنا نبلغك قبل ما تجي.</p></div>
+      <div class="card"><div class="ico"><i class="ic ic-shield"></i></div><h3>مواد آمنة على الطلاء</h3><p>شامبو مخصص للسيارات وقفازات ناعمة، بدون أي منظفات قاسية.</p></div>
+      <div class="card"><div class="ico"><i class="ic ic-check"></i></div><h3>فحص قبل التسليم</h3><p>نمر على السيارة معك قبل ما تطلع، وأي ملاحظة تصلحها على طول.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>شغلنا</h2><p>صور توضيحية من داخل المغسلة.</p></div>
+    <div class="gallery">
+      <div class="tile" style="background:linear-gradient(140deg,#0e7490,#22d3ee)"><span class="label">غسيل خارجي</span></div>
+      <div class="tile" style="background:linear-gradient(140deg,#155e75,#0ea5e9)"><span class="label">تلميع جنوط</span></div>
+      <div class="tile" style="background:linear-gradient(140deg,#0f172a,#0e7490)"><span class="label">تنظيف داخلي</span></div>
+      <div class="tile" style="background:linear-gradient(140deg,#0891b2,#67e8f9)"><span class="label">لمعة نهائية</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head"><h2>آراء العملاء</h2><p>تقييمات مختارة من قوقل ماب.</p></div>
+    <div class="quotes">
+      <div class="quote"><div class="stars">★★★★★</div><p>أسرع مغسلة جربتها في الرياض. حجزت من الجوال ووصلت لقيت السيارة تنتظرني، وخلصت في ربع ساعة.</p><div class="who"><span class="avatar">أ</span> أبو سعود</div></div>
+      <div class="quote"><div class="stars">★★★★★</div><p>الغسلة الكاملة تستاهل. نظفوا الداخلية بعناية وما لقيت أي أثر ماء على الطبلون.</p><div class="who"><span class="avatar">م</span> محمد العتيبي</div></div>
+      <div class="quote"><div class="stars">★★★★☆</div><p>شغل ممتاز وأسعارهم معقولة. الأفضل تحجز قبلها بيوم في الويكند.</p><div class="who"><span class="avatar">ف</span> فهد الحربي</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="booking">
+  <div class="container">
+    <div class="booking">
+      <div>
+        <h2 style="margin:0 0 10px;font-size:28px">احجز في أقل من دقيقة</h2>
+        <p style="color:var(--muted);margin:0 0 22px">اختر الباقة والوقت، ونتواصل معك لتأكيد الموعد.</p>
+        <div class="info-list">
+          <div class="row"><span class="ico"><i class="ic ic-pin"></i></span><div><b>الموقع</b><span>طريق الأمير محمد بن سلمان، حي الياسمين، الرياض</span></div></div>
+          <div class="row"><span class="ico"><i class="ic ic-clock"></i></span><div><b>أوقات العمل</b><span>السبت - الخميس 9 ص إلى 11 م · الجمعة 2 م إلى 11 م</span></div></div>
+          <div class="row"><span class="ico"><i class="ic ic-phone"></i></span><div><b>الجوال</b><span>055 000 0000 (رقم تجريبي)</span></div></div>
+        </div>
+        <div class="map" style="margin-top:22px">خريطة الموقع · بيانات تجريبية</div>
+      </div>
+      <form class="form" onsubmit="return demoSubmit(event)">
+        <div><label for="n">الاسم</label><input id="n" placeholder="اسمك الكريم" required></div>
+        <div><label for="p">رقم الجوال</label><input id="p" inputmode="tel" placeholder="05X XXX XXXX" required></div>
+        <div><label for="c">نوع السيارة</label><select id="c"><option>سيدان</option><option>SUV</option><option>سيارة كبيرة</option></select></div>
+        <div><label for="s">الباقة</label><select id="s"><option>الغسلة السريعة - 25 ر.س</option><option>الغسلة الكاملة - 45 ر.س</option><option>تلميع وحماية - 120 ر.س</option></select></div>
+        <div><label for="d">اليوم</label><input id="d" type="date"></div>
+        <div><label for="t">الوقت</label><select id="t"><option>10:00 ص</option><option>12:00 م</option><option>4:00 م</option><option>8:00 م</option></select></div>
+        <div class="full"><label for="m">ملاحظات (اختياري)</label><textarea id="m" rows="3" placeholder="أي شيء نحتاج نعرفه عن السيارة"></textarea></div>
+        <div class="full"><button class="btn btn-primary" type="submit" style="width:100%">تأكيد الحجز</button></div>
+        <p class="note full" id="ok" style="display:none;color:#0f766e;font-weight:700">تم استلام طلبك (نموذج تجريبي - لن يُرسل شيء).</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div><h4>لمعة</h4><p style="margin:0">مغسلة سيارات في حي الياسمين بالرياض. عناية بالسيارة، أسعار واضحة، وحجز سهل.</p></div>
+      <div><h4>روابط</h4><p style="margin:0;display:grid;gap:6px"><a href="#services">الباقات</a><a href="#reviews">آراء العملاء</a><a href="#booking">الحجز</a></p></div>
+      <div><h4>تواصل</h4><p style="margin:0;display:grid;gap:6px"><span>055 000 0000 (تجريبي)</span><span>السبت - الخميس 9 ص - 11 م</span><span>الرياض، حي الياسمين</span></p></div>
+    </div>
+    <div class="fine"><span>نموذج تجريبي أُعدّ للعرض — الاسم والنشاط والأرقام والأسعار وكل البيانات وهمية.</span><span>صفحة عرض · 2026</span></div>
+  </div>
+</footer>
+
+<a class="fab" href="#booking">واتساب · احجز</a>
+<script>
+function demoSubmit(e){e.preventDefault();document.getElementById('ok').style.display='block';return false;}
+</script>
+</body>
+</html>
